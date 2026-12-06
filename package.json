@@ -1,0 +1,14 @@
+{
+  "name": "agentquest-badge-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A deterministic, dependency-free AgentQuest profile PNG renderer.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "render": "node main.ts"
+  }
+}
